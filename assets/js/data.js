@@ -29,7 +29,7 @@ window.SITE = {
     "sub": "2015 – present"
   },
   {
-    "value": "235",
+    "value": "312",
     "label": "Citations",
     "sub": "Google Scholar"
   },
@@ -189,7 +189,7 @@ window.SITE = {
       "AI & Structure Prediction",
       "Multiscale Simulation"
     ],
-    "featured": false,
+    "featured": true,
     "firstAuthor": true
   },
   {
@@ -239,7 +239,7 @@ window.SITE = {
       "AI & Structure Prediction",
       "Protein Evolution"
     ],
-    "featured": false,
+    "featured": true,
     "firstAuthor": false
   },
   {
@@ -264,7 +264,7 @@ window.SITE = {
       "Protein Dynamics & Allostery",
       "Biomolecular Condensates"
     ],
-    "featured": false,
+    "featured": true,
     "firstAuthor": true
   },
   {
@@ -387,7 +387,7 @@ window.SITE = {
       "Protein Dynamics & Allostery",
       "Folding & Free Energy"
     ],
-    "featured": false,
+    "featured": true,
     "firstAuthor": false
   },
   {
